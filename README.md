@@ -1,5 +1,6 @@
+![1689494406156](https://github.com/user-attachments/assets/dfd21b7c-fbdc-4c6a-9e97-4a272b71b348)
+
 # Summary
-<div align="center">
   <h1>👋 Hi, I'm Rismanian</h1>
   <h3>DevOps & Cloud Engineer • Automation • Scalable Infrastructure • Networking & Hardware</h3>
 </div>
