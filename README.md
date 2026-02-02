@@ -1,16 +1,30 @@
-## Hi there 👋
+# Summary
+<div align="center">
+  <h1>👋 Hi, I'm Rismanian</h1>
+  <h3>DevOps & Cloud Engineer • Automation • Scalable Infrastructure • Networking & Hardware</h3>
+</div>
 
-<!--
-**FatemehRismanian/FatemehRismanian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <em>Designing reliable, automated systems that scale — and empowering others to do the same.</em>
+</p>
 
-Here are some ideas to get you started:
+Passionate DevOps & Cloud Engineer with strong expertise in **automation**, **cloud-native technologies**, **scalable infrastructure**, **networking**, and **hardware optimization**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Eager to tackle advanced challenges in GitOps, zero-downtime deployments, multi-cloud strategies, and modern IaC.
+
+### 🌱 Mission
+Driven to foster collaboration, idea exchange, and knowledge sharing in the DevOps community.
+
+Open to contributions from all levels — beginners to experts — passionate about pipelines, Kubernetes, observability, and cloud architecture.
+
+**Join in** to:
+- Share practical patterns and lessons learned
+- Collaborate on open-source DevOps tools & templates
+- Grow in a supportive, inclusive space
+
+Let's automate smarter — one reliable pipeline at a time. 🚀
+
+💬 Open to discussions, collaborations, PRs, or DevOps conversations.  
+📫 Reach out: f.rismanian@gmail.com
+
+#DevOps #Cloud #IaC #Kubernetes #Automation #OpenSource
